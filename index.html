@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – NoiseLog</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red:    #c0392b;
+      --red2:   #e74c3c;
+      --navy:   #1a1a2e;
+      --navy2:  #16213e;
+      --card:   #0f3460;
+      --text:   #e8eaf6;
+      --muted:  #9fa8da;
+      --border: rgba(255,255,255,0.08);
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--navy);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #0a0f1e 0%, var(--navy2) 60%, #1a0a0a 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .logo-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--red);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(192,57,43,0.45);
+      flex-shrink: 0;
+    }
+
+    .logo-icon svg { width: 30px; height: 30px; }
+
+    header h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #fff;
+    }
+
+    header .badge {
+      display: inline-block;
+      margin-top: 8px;
+      background: rgba(192,57,43,0.20);
+      border: 1px solid rgba(192,57,43,0.45);
+      color: #ff8a80;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Main layout ── */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 52px 24px 80px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .meta-chip {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ── Summary cards ── */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
+    .summary-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 18px;
+    }
+
+    .summary-card .icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .summary-card h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .summary-card p {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 44px;
+    }
+
+    section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: var(--red);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    section p {
+      color: #c5cae9;
+      margin-bottom: 12px;
+    }
+
+    section ul, section ol {
+      padding-left: 20px;
+      color: #c5cae9;
+    }
+
+    section li {
+      margin-bottom: 8px;
+    }
+
+    /* ── Data table ── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 12px;
+      font-size: 14px;
+    }
+
+    .data-table th {
+      background: rgba(192,57,43,0.18);
+      color: #ff8a80;
+      font-weight: 600;
+      text-align: left;
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(192,57,43,0.30);
+    }
+
+    .data-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: #c5cae9;
+      vertical-align: top;
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+
+    .data-table .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.08);
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-family: monospace;
+      color: #b0bec5;
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(192,57,43,0.10);
+      border-left: 3px solid var(--red);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: #c5cae9;
+      font-size: 15px;
+    }
+
+    .highlight strong { color: #fff; }
+
+    /* ── Contact ── */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(192,57,43,0.12), rgba(15,52,96,0.30));
+      border: 1px solid rgba(192,57,43,0.30);
+      border-radius: 14px;
+      padding: 24px 22px;
+    }
+
+    .contact-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .contact-card a {
+      color: #ff8a80;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-card a:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
+    footer {
+      background: rgba(0,0,0,0.25);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer a { color: #ff8a80; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">
+      <!-- Mic SVG -->
+      <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="3" width="10" height="16" rx="5" fill="white"/>
+        <path d="M6 15 Q6 23 15 23 Q24 23 24 15" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <line x1="15" y1="23" x2="15" y2="27" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="10" y1="27" x2="20" y2="27" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h1>NoiseLog</h1>
+  </div>
+  <div class="badge">Privacy Policy</div>
+</header>
+
+<!-- ═══════════════════════ MAIN ═══════════════════════ -->
+<main>
+
+  <!-- Meta chips -->
+  <div class="meta">
+    <span class="meta-chip">Effective: May 28, 2026</span>
+    <span class="meta-chip">Developer: LeoneSoft</span>
+    <span class="meta-chip">App: NoiseLog – Complaint Recorder</span>
+  </div>
+
+  <!-- Summary cards -->
+  <div class="summary-grid">
+    <div class="summary-card">
+      <div class="icon">🔒</div>
+      <h3>No Selling</h3>
+      <p>Your data is never sold or shared with third parties.</p>
+    </div>
+    <div class="summary-card">
+      <div class="icon">📱</div>
+      <h3>On-Device Only</h3>
+      <p>All recordings and logs are stored locally on your device.</p>
+    </div>
+    <div class="summary-card">
+      <div class="icon">🗑️</div>
+      <h3>You Control It</h3>
+      <p>Delete your data at any time by uninstalling the app.</p>
+    </div>
+    <div class="summary-card">
+      <div class="icon">📄</div>
+      <h3>Transparent</h3>
+      <p>We explain exactly what is collected and why, below.</p>
+    </div>
+  </div>
+
+  <!-- 1. Introduction -->
+  <section>
+    <h2><span class="num">1</span> Introduction</h2>
+    <p>
+      LeoneSoft ("we", "our", "us") built the <strong>NoiseLog – Complaint Recorder</strong> app
+      (the "App"). This page informs you of our policies regarding the collection, use, and
+      disclosure of personal information when you use the App.
+    </p>
+    <p>
+      By using the App, you agree to the collection and use of information in accordance with
+      this policy. We will not use or share your information with anyone except as described here.
+    </p>
+  </section>
+
+  <!-- 2. Information Collected -->
+  <section>
+    <h2><span class="num">2</span> Information We Collect</h2>
+    <p>The App requests access to the following device capabilities:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Storage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag">MICROPHONE</span> Audio</td>
+          <td>Measure dB levels and record noise incidents</td>
+          <td>On-device only</td>
+        </tr>
+        <tr>
+          <td><span class="tag">LOCATION</span> GPS Coordinates</td>
+          <td>Tag incidents with location; auto-fill address in PDF reports</td>
+          <td>On-device only</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight">
+      <strong>Important:</strong> Audio recordings are processed in real-time to extract dB
+      measurements only. No audio files are stored or transmitted. GPS coordinates are
+      saved only to the local database on your device.
+    </div>
+  </section>
+
+  <!-- 3. How We Use Information -->
+  <section>
+    <h2><span class="num">3</span> How We Use Your Data</h2>
+    <p>Data collected is used exclusively for the following purposes:</p>
+    <ul>
+      <li>Recording and logging noise incidents with timestamps and dB measurements</li>
+      <li>Attaching GPS coordinates to individual log entries</li>
+      <li>Generating PDF complaint reports containing your recorded incidents</li>
+      <li>Auto-filling your address field using reverse geocoding (on-device, via the OS)</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> use your data for analytics, profiling, advertising targeting,
+      or any purpose beyond the App's core noise-logging function.
+    </p>
+  </section>
+
+  <!-- 4. Data Sharing -->
+  <section>
+    <h2><span class="num">4</span> Third-Party Data Sharing</h2>
+    <p>
+      We do <strong>not</strong> share, sell, rent, or trade your personal data with any
+      third parties, with one exception:
+    </p>
+    <ul>
+      <li>
+        <strong>Google AdMob</strong> — The free tier of the App displays ads served by
+        Google AdMob. AdMob may collect device identifiers and usage data to serve
+        relevant ads. This is governed by
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener"
+           style="color:#ff8a80;">Google's Privacy Policy</a>.
+        You can opt out of personalised ads in your device Settings → Google → Ads.
+      </li>
+    </ul>
+    <div class="highlight">
+      Upgrading to <strong>NoiseLog Pro</strong> removes all ads entirely.
+    </div>
+  </section>
+
+  <!-- 5. Data Retention -->
+  <section>
+    <h2><span class="num">5</span> Data Retention &amp; Deletion</h2>
+    <p>
+      All noise incident records, GPS coordinates, and settings are stored in a local
+      SQLite database on your device. No data is transmitted to our servers.
+    </p>
+    <p>To delete your data:</p>
+    <ul>
+      <li>Delete individual records from within the App's history screen.</li>
+      <li>Uninstall the App to permanently remove all stored data.</li>
+    </ul>
+  </section>
+
+  <!-- 6. Permissions -->
+  <section>
+    <h2><span class="num">6</span> App Permissions</h2>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Required</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag">RECORD_AUDIO</span></td>
+          <td>Yes</td>
+          <td>Measure ambient decibel levels for noise logging</td>
+        </tr>
+        <tr>
+          <td><span class="tag">ACCESS_FINE_LOCATION</span></td>
+          <td>Optional</td>
+          <td>Tag recordings with GPS; auto-fill report address</td>
+        </tr>
+        <tr>
+          <td><span class="tag">ACCESS_COARSE_LOCATION</span></td>
+          <td>Optional</td>
+          <td>Fallback location when fine GPS is unavailable</td>
+        </tr>
+        <tr>
+          <td><span class="tag">FOREGROUND_SERVICE</span></td>
+          <td>Yes</td>
+          <td>Continue recording while the screen is off</td>
+        </tr>
+        <tr>
+          <td><span class="tag">SCHEDULE_EXACT_ALARM</span></td>
+          <td>Optional</td>
+          <td>Send trial-expiry reminder notification</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      You can revoke location permission at any time in Android Settings without affecting
+      the core recording functionality.
+    </p>
+  </section>
+
+  <!-- 7. Children -->
+  <section>
+    <h2><span class="num">7</span> Children's Privacy</h2>
+    <p>
+      The App is not directed at children under the age of 13. We do not knowingly collect
+      personal information from children under 13. If you believe a child has provided us
+      with personal information, please contact us so we can take appropriate action.
+    </p>
+  </section>
+
+  <!-- 8. Security -->
+  <section>
+    <h2><span class="num">8</span> Security</h2>
+    <p>
+      Since all data is stored locally on your device, security depends on your device's
+      built-in protections (screen lock, encryption). We do not transmit personal data over
+      the internet, so there is no server-side security risk for your recordings.
+    </p>
+  </section>
+
+  <!-- 9. Changes -->
+  <section>
+    <h2><span class="num">9</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Changes will be posted on this
+      page with an updated effective date. We encourage you to review this page periodically.
+      Continued use of the App after changes constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <!-- 10. Contact -->
+  <section>
+    <h2><span class="num">10</span> Contact Us</h2>
+    <div class="contact-card">
+      <h3>LeoneSoft</h3>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <p style="margin-top:10px;">
+        📧 Email: <a href="mailto:leonesoft@gmail.com">leonesoft@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer>
+  <p>&copy; 2026 LeoneSoft · <a href="mailto:leonesoft@gmail.com">leonesoft@gmail.com</a></p>
+  <p style="margin-top:6px;">NoiseLog – Noise Complaint Recorder</p>
+</footer>
+
+</body>
+</html>
